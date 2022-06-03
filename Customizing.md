@@ -105,15 +105,15 @@ Boxes / Decoration
  - strike, strike through the text
  - hidden / hide, no see
 
-## Configuring the Makefile
+# Configuring the Makefile
 
-### Flags
+## Flags
 
  - OUT, output binary
  - CC, base C compiler options ***-I./inc needed***
  - VER, version if editing please add `E-` to the start so people know it's an edited version.
 
-### Commands
+## Commands
 
  - all, test
  - test, random tests
@@ -124,49 +124,51 @@ Boxes / Decoration
  - uninstall, uninstall IMD
  - ${OUT}, base build of IMD
 
-### conf.py
+# conf.py
 
 conf.py generates the conf.h file from /confs/default.json, sorry that conf.py is spaghetti code.
 
-### genversion
+# genversion
 
 genversion get git rev-list and generates vinfo.h
 
-### /src/main.c
+# Files
+
+## /src/main.c
 
 Controls all other function calls, and stores some random function.
 
-### /src/settings.c
+## /src/settings.c
 
 Reads argc and argv, returns settings structure with the parse data.
 
 Also shows version info is `-v` or `--version`
 
-### /src/reader.c
+## /src/reader.c
 
 Reads file or pipe.
 
-### /src/styling.c
+## /src/styling.c
 
 Styles the raw data using bit fields, counters, and colors.
 
-### /src/syntax.c
+## /src/syntax.c
   
 Only ran if `-s` and `--no-syntax` are not set.
 
 An extension of `/src/styling.c` used for styling syntax.
 
-### /src/split.c
+## /src/split.c
 
 Splits data input into a list of strings to be less or raw printed, and decorated.
 
-### /src/rawPrint.c
+## /src/rawPrint.c
 
 Only ran if `-r` or `--raw` is set.
 
 Prints data with decoration if not `-d` and `--no-decoration`.
 
-### /src/lessPrint.c
+## /src/lessPrint.c
 
 Only ran if `-r` and `--raw` are not set.
 
@@ -176,23 +178,23 @@ Prints with a pager and some simple vim inspired commands.
 
 Use `char keypress ()` to get one keypress.
 
-### /inc/chars.h
+## /inc/chars.h
 
 Defines some useful chars.
 
-### /inc/reader.h
+## /inc/reader.h
 
 Defines stuff for `/src/reader.c`
 
-### /inc/settings.h
+## /inc/settings.h
 
 Defines bit field data and Settings structure.
 
-### /inc/split.h
+## /inc/split.h
 
 Defines StrArray structure.
 
-### /inc/styling.h
+## /inc/styling.h
 
 Defines bit field data.
 
