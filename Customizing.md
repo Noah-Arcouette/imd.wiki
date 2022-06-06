@@ -202,4 +202,4 @@ Defines bit field data.
 
 Edit the `./inc/` or `./src/` directories in the git repo.
 
-Or once installed edit the `/etc/imd/src/` directory then build with `imd-rebuild`. ***Warning: the `genversion` and `conf.py` files have already been ran at install and not copied to `/etc/imd/`. Edit `/etc/imd/src/vinfo.h` file for version info, and `/etc/imd/src/conf.h` for colors.***
+Or once installed edit the `/etc/imd/src/` directory then build with `imd-rebuild <cflags>`. ***Warning: the `genversion` and `conf.py` files have already been ran at install and not copied to `/etc/imd/`. Edit `/etc/imd/src/vinfo.h` file for version info, and `/etc/imd/src/conf.h` for colors.***
