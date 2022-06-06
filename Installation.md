@@ -1,10 +1,10 @@
 # Required
 
- - (MAKE) A C compiler ( GCC, CLang, etc ).
+ - A C compiler ( GCC, CLang, etc ).
  - (MAKE) Git
  - (MAKE) Python3
- - (MAKE) GNUMake
- - (MAKE) BinUtils
+ - GNUMake
+ - BinUtils
  - (MAKE) GZip
  - LibC ( GLibC, MuslLibC, etc ).
 
