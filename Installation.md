@@ -51,4 +51,10 @@ Run `make` or `make all` to configure, build, and run `${OUT} ./test.md`
 
 `sudo make uninstall` will remove IMD from your system.
 
+# IMD-Rebuild
+
+The `imd-rebuild` script is installed with IMD and allows you to edit the sources after installation.
+
+After editing the sources at `/etc/imd/src/` run `imd-rebuild <cflags>`
+
 
