@@ -19,9 +19,7 @@ This is being build on Arch Linux x86_64, it may or may not work on 32-bit syste
 
 Run `sudo make install` and that's it.
 
-# No Dependencies Install
-
-IMD is designed to be able to run with out **any** dependencies.
+# Static Install
 
 Run `sudo make install CFLAGS="--static"`
 
