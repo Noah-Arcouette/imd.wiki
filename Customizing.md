@@ -74,6 +74,14 @@ Boxes / Decoration
  - bg, the background color
  - styles, the text styles
 
+### Hex Colors
+
+`#RRGGBB`
+
+exp
+
+`#ff0000`
+
 ### Colors
 
  - default
