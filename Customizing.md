@@ -144,7 +144,11 @@ genversion get git rev-list and generates vinfo.h
 
 ## /src/main.c
 
-Controls all other function calls, and stores some random function.
+Controls all other function calls.
+
+## /src/useful.c 
+
+Contains useful functions.
 
 ## /src/settings.c
 
@@ -186,6 +190,14 @@ Prints with a pager and some simple vim inspired commands.
 
 Use `char keypress ()` to get one keypress.
 
+## /src/menu.c
+
+`void addDir (char *path, struct StrArray *files);` Gets all .md or .MD files in all directories and sub-directories of `path` then adds them to files.
+
+`ssize_t showMenu (struct StrArray files, struct Settings s);` Show and selects all files. Return value is the index of the file in `files` or -1 if non selected.
+
+`void menu (struct Settings *s);` Controls and sets up the menu. Value `s->file` will be changed to selected file. 
+
 ## /inc/chars.h
 
 Defines some useful chars.
@@ -205,6 +217,10 @@ Defines StrArray structure.
 ## /inc/styling.h
 
 Defines bit field data.
+
+## /inc/menu.h
+
+Defines menu function.
 
 # Sources
 
