@@ -8,7 +8,7 @@ IMD was made as a improved version of [MD](https://github.com/Noah-Arcouette/md)
 
 IMD was designed without any libraries or run-times. It's configured in JSON and uses a [python3](https://www.python.org/) script to turn the JSON into a conf.h C Header file.
 
-IMD is made to be fast, small ( Dynamic shouldn't be bigger then 21K, Static shouldn't be bigger than 900K ), optimized, configurable, and most importantly useful.
+IMD is made to be fast, small ( Dynamic shouldn't be bigger then 30K, Static shouldn't be bigger than 900K ), optimized, configurable, and most importantly useful.
 
 IMD should be the only thing you need to use to view and read Markdown files.
 
