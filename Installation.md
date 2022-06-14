@@ -17,11 +17,11 @@ This is being build on Arch Linux x86_64, it may or may not work on 32-bit syste
 
 # Simple Install
 
-Run `sudo make install` and that's it.
+Run `./install` and that's it.
 
 # Static Install
 
-Run `sudo make install CFLAGS="--static"`
+Run `./install "-static"`
 
 ***Warning: possible security update to LibC will not be auto implemented and will require a rebuild of IMD***
 
@@ -47,7 +47,7 @@ Run `make` or `make all` to configure, build, and run `${OUT} ./test.md`
 
 `make build` will configure, build, strip, and compress the program.
 
-`sudo make install` will clean, configure, build, strip, compress, and install file to the system.
+`./install` will clean, configure, build, strip, compress, and install file to the system.
 
 `sudo make uninstall` will remove IMD from your system.
 
